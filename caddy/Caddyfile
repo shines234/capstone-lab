@@ -1,0 +1,6 @@
+{$SITE_DOMAIN} {
+  reverse_proxy api:8000
+}
+:8080 {
+  reverse_proxy api:8000
+}

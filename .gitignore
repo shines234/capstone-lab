@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+pytest_cache/
+.python-version
+.ruff_cache/
+.mypy_cache/
+*.log
+
+# Env files (keep .env.example tracked)
+.env
+.env.local
+
+# Editors
+.vscode/
+.idea/
+
+# Node (if ever added)
+node_modules/
